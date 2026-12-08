@@ -2,7 +2,7 @@
 
 v0.3.3 提供微信、微信输入法和豆包网页匿名语音三个后端。版本或指纹不匹配只警告，窗口支持完整错误与警告详情。无需安装 Python、conda 或 FFmpeg。
 
-1. 解压整个 `WeChatASRBridge-0.3.3-windows-x64-portable.zip`，保留 `_internal` 文件夹，不能只移动 EXE。
+1. 解压整个 `WeChatASRBridge-0.3.4-windows-x64-portable.zip`，保留 `_internal` 文件夹，不能只移动 EXE。
 2. 启动 `WeChatASRBridge.exe`，点击「启动服务」。
 3. 首页显示三个独立并发池。绿色格子表示占用，空闲格子不填色。
 4. 在「手动转写」页选择 model，选择音频或使用合成示例，再点击「开始识别」。

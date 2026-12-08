@@ -16,7 +16,7 @@ No browser credentials are read for Doubao. Version and fingerprint differences 
 
 ## Desktop application
 
-Extract the entire `WeChatASRBridge-0.3.3-windows-x64-portable.zip` and run the executable. Keep `_internal` beside it. A local build is written to `dist/`; the latest published GitHub release may precede the source version.
+Extract the entire `WeChatASRBridge-0.3.4-windows-x64-portable.zip` and run the executable. Keep `_internal` beside it. A local build is written to `dist/`; the latest published GitHub release may precede the source version.
 
 The **Home** tab shows service status, independent concurrency pools, Base URL, model identifiers and a documentation button. Green squares indicate occupied slots. The **Manual transcription** tab provides model selection, file/sample selection and result copying/saving.
 

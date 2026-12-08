@@ -6,7 +6,7 @@
 
 ## 窗口版
 
-使用与源码版本对应的 `WeChatASRBridge-0.3.3-windows-x64-portable.zip`，解压整个文件夹并运行 `WeChatASRBridge.exe`。本地构建产物在 `dist/`；GitHub Releases 的最新正式发布版本可能早于当前源码。
+使用与源码版本对应的 `WeChatASRBridge-0.3.4-windows-x64-portable.zip`，解压整个文件夹并运行 `WeChatASRBridge.exe`。本地构建产物在 `dist/`；GitHub Releases 的最新正式发布版本可能早于当前源码。
 
 - **首页**：服务状态、三个独立并发池、Base URL、model 和接口文档入口。每个小格代表一个并发名额，占用显示绿色，空闲无填色。
 - **手动转写**：选择 model、选择音频或示例音频、识别、复制或保存文字。

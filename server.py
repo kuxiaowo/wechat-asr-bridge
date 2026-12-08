@@ -28,7 +28,7 @@ log = logging.getLogger(__name__)
 
 MODELS = ('wechat-voice',)
 MODEL_CREATED = int(time.time())
-app = FastAPI(title='ASR Bridge', version='0.3.3', docs_url=None, redoc_url=None)
+app = FastAPI(title='ASR Bridge', version='0.3.4', docs_url=None, redoc_url=None)
 backend = WechatBackend()
 MAX_CONCURRENCY = 4
 gate = anyio.Semaphore(MAX_CONCURRENCY)
